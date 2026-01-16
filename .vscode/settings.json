@@ -1,0 +1,37 @@
+﻿{
+    // Basic C++ configuration
+    "files.associations": {
+        "*.h": "cpp"
+    },
+    
+    // Compiler settings for IntelliSense
+    "C_Cpp.default.cppStandard": "c++17",
+    "C_Cpp.default.compilerPath": "g++.exe",
+    "C_Cpp.default.intelliSenseMode": "windows-gcc-x64",
+    
+    // Hide build artifacts in VS Code explorer
+    "files.exclude": {
+        "**/bin": true,
+        "**/build": true,
+        "**/*.exe": true,
+        "**/*.obj": true,
+        "**/*.log": true
+    },
+    
+    // Search settings
+    "search.exclude": {
+        "bin/": true,
+        "build/": true
+    },
+    
+    // Editor settings
+    "editor.formatOnSave": true,
+    "editor.wordWrap": "off",
+    "editor.tabSize": 4,
+    
+    // File watching
+    "files.watcherExclude": {
+        "**/bin/**": true,
+        "**/build/**": true
+    }
+}
